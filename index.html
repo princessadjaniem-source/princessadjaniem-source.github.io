@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Portfolio</title>
+<title>Princess Adjanie Macaraob | Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -169,7 +169,7 @@ section { padding: 84px 0; }
 .fact:last-child { border-bottom: 0; }
 .fact dt { color: var(--muted); font-size: 0.95rem; }
 .fact dd { margin: 0; font-weight: 600; text-align: right; overflow-wrap: anywhere; }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 32px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 14px; margin-top: 32px; }
 .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
 .stat b { display: block; font-family: var(--font-display); font-size: 2rem; font-weight: 800; color: var(--accent); line-height: 1.1; font-variant-numeric: tabular-nums; }
 .stat span { color: var(--muted); font-size: 0.92rem; }
@@ -306,7 +306,7 @@ footer { padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--m
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
 @media (max-width: 520px) {
-  .stats { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+  .stats { gap: 8px; }
   .stat { padding: 14px 10px; }
   .stat b { font-size: 1.5rem; }
   .timeline { padding-left: 28px; }
@@ -488,133 +488,127 @@ footer { padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--m
    between the quotation marks. Keep the commas and brackets as they are.
    ===================================================================== */
 const PROFILE = {
-  name: "Juan Dela Cruz",
-  firstName: "Juan",
+  name: "Princess Adjanie V. Macaraob",
   photo: "",                       // Paste a link or image data here. Empty shows a placeholder.
-  roles: ["BS Information Technology Student", "Web Developer", "Problem Solver"],
-  availability: "Open to internships",
-  summary: "I am a [year level] [course] student at [University Name]. I enjoy turning ideas into working projects, and I am looking for an internship where I can learn from a team and contribute real work.",
+  roles: ["Information Systems Student", "Data Analysis", "Requirements Gathering", "Front-End Development"],
+  availability: "Expected graduation 2027",
+  summary: "Information Systems student with academic project experience in data analysis, requirements gathering, documentation, project coordination, and front-end system development.",
 
   about: [
-    "I am a motivated student who builds practical projects, from planning and design to testing and presentation. Write your professional summary here in two or three sentences.",
-    "Add a second paragraph about what drives you, the kind of work you want to do, and what you bring to a team.",
-    "Add a third short paragraph about your interests outside school, such as organizations, volunteer work, or hobbies."
+    "I am an Information Systems student at Kolehiyo ng Lungsod ng Dasmariñas, expected to graduate in 2027. My academic projects cover data analysis, requirements gathering, documentation, project coordination, and front-end system development.",
+    "I work with Excel, SQL, Power BI and Jira, and I bring strong problem-solving, communication, collaboration, and attention to detail to every project."
   ],
   stats: [
-    { value: "4", label: "Academic projects" },
-    { value: "1.50", label: "GWA / GPA" },
-    { value: "3", label: "Years of study" }
+    { value: "3", label: "Academic projects" },
+    { value: "2027", label: "Expected graduation" }
   ],
   facts: [
-    ["Location", "City, Philippines"],
-    ["Course", "BS Information Technology"],
-    ["Year level", "3rd year"],
-    ["Graduation", "2027"],
-    ["Interests", "Web, Data, UI design"]
+    ["Location", "Cavite, Philippines"],
+    ["Course", "BS Information Systems"],
+    ["School", "Kolehiyo ng Lungsod ng Dasmariñas"],
+    ["Graduation", "Expected 2027"],
+    ["Focus", "Data analysis, requirements, front-end"]
   ],
 
   education: [
     {
-      level: "College", degree: "Bachelor of Science in [Your Course]", school: "[University Name], City",
-      years: "2023 to Present", current: true,
-      points: ["GWA: 1.50 (replace with yours)", "Dean's Lister, 1st Semester 2024", "Relevant courses: Web Development, Database Systems, Software Engineering"]
+      level: "College", degree: "Bachelor of Science in Information Systems", school: "Kolehiyo ng Lungsod ng Dasmariñas",
+      years: "Expected graduation 2027", current: true,
+      points: []
     },
     {
-      level: "Senior High School", degree: "[Strand or Track]", school: "[Senior High School Name], City",
-      years: "2021 to 2023", current: false,
-      points: ["With Honors", "Capstone: [Title of your research or project]"]
+      level: "", degree: "Senior High School", school: "St. Jude College, Dasmariñas City, Cavite",
+      years: "Graduated 2022", current: false,
+      points: ["Academic Awardee", "With Honor"]
     },
     {
-      level: "Junior High School", degree: "Junior High School Diploma", school: "[Junior High School Name], City",
-      years: "2017 to 2021", current: false,
-      points: ["Add an award or activity here"]
+      level: "", degree: "Junior High School", school: "Dasmariñas North National High School",
+      years: "Graduated 2020", current: false,
+      points: ["Consistent With Honor"]
     }
   ],
 
   projects: [
     {
-      title: "Smart Campus Attendance System", type: "Capstone", year: "2025",
-      role: "Project Leader and Backend Developer",
-      summary: "A web system that records student attendance with QR codes and gives instructors a live class report.",
-      overview: "Write two or three sentences about the problem the project solved, who it was for, and how it worked.",
-      responsibilities: ["Planned tasks and deadlines for a team of 4", "Designed the database and built the server logic", "Led testing sessions with 30 students and 3 instructors"],
-      outcome: "Presented to a panel and rated 94 out of 100.",
-      tools: ["PHP", "MySQL", "JavaScript", "Figma"], link: "", linkLabel: "View project"
+      title: "Web-Based Recommendation System with Point-of-Sale and Inventory", type: "Capstone", year: "",
+      role: "Capstone Team Leader and Requirements Analyst",
+      summary: "A web-based recommendation system with point-of-sale and inventory features, built as our capstone project.",
+      overview: "Our capstone project combines a recommendation system with point-of-sale and inventory management. I worked with the client to understand what they needed and turned it into clear process flows for the team.",
+      responsibilities: [
+        "Communicated with the client to clarify requirements",
+        "Translated their needs into clear process flows",
+        "Contributed to the development of the POS and inventory system",
+        "Led and coordinated the team by monitoring progress and facilitating communication"
+      ],
+      outcome: "The team completed the project requirements and deliverables.",
+      tools: ["Draw.io", "Google Workspace"], link: "", linkLabel: "View project"
     },
     {
-      title: "Barangay Services Mobile App", type: "Mobile", year: "2024",
-      role: "UI/UX Designer and Front-End Developer",
-      summary: "A mobile app that lets residents request barangay certificates and track their status.",
-      overview: "Describe the app, the users, and the main features in two or three sentences.",
-      responsibilities: ["Interviewed 15 residents to learn what they needed", "Designed wireframes and a clickable prototype", "Built the screens and connected them to the data"],
-      outcome: "Users finished a certificate request in under two minutes during testing.",
-      tools: ["Flutter", "Firebase", "Figma"], link: "", linkLabel: "View project"
+      title: "MeLaundry Point-of-Sales System", type: "Web", year: "",
+      role: "Front-End Developer",
+      summary: "A point-of-sales system where I built the front-end interface, including the dashboard and pages.",
+      overview: "MeLaundry is a point-of-sales system. I developed its front-end interface so the dashboard and pages are clear to use and support what the system does.",
+      responsibilities: [
+        "Developed the system's front-end interface",
+        "Built a clear and usable dashboard",
+        "Built the pages that supported the system's functions"
+      ],
+      outcome: "A clear, usable dashboard and pages that supported the system's functions.",
+      tools: ["HTML", "CSS", "Bootstrap"], link: "", linkLabel: "View project"
     },
     {
-      title: "Online Learning Habits Study", type: "Research", year: "2024",
+      title: "Executive Supply Chain Dashboard", type: "Data", year: "",
       role: "Data Analyst",
-      summary: "A survey study on how students manage online classes, with charts and recommendations.",
-      overview: "Describe your research question, your respondents, and what you found.",
-      responsibilities: ["Wrote and distributed the survey", "Cleaned and analyzed 120 responses", "Prepared charts and the findings section"],
-      outcome: "Findings were presented during the department research forum.",
-      tools: ["Excel", "Python", "Google Forms"], link: "", linkLabel: "Read the paper"
-    },
-    {
-      title: "Inventory System for a Local Store", type: "Web", year: "2023",
-      role: "Full-Stack Developer",
-      summary: "A simple web app that tracks stock, sales, and low-stock alerts for a small neighborhood store.",
-      overview: "Explain what the store needed and how your system helped.",
-      responsibilities: ["Built the product, stock, and sales pages", "Created the reports and low-stock alerts", "Trained the store owner to use the system"],
-      outcome: "Replaced the owner's paper notebook for daily stock counts.",
-      tools: ["HTML", "CSS", "JavaScript", "MySQL"], link: "", linkLabel: "View project"
+      summary: "An Excel dashboard that tracks demand, shipping activity, and supplier performance.",
+      overview: "I analyzed order data in Excel to monitor demand, shipping activities, and supplier performance, then presented what I found.",
+      responsibilities: [
+        "Analyzed order data using PivotTables and slicers",
+        "Developed KPIs to track order fulfillment and delivery performance",
+        "Presented key insights and recommendations from the analysis"
+      ],
+      outcome: "",
+      tools: ["Microsoft Excel"], link: "", linkLabel: "View project"
     }
   ],
 
   skills: [
-    { name: "Web development", level: 85 },
-    { name: "Database design", level: 78 },
-    { name: "UI and UX design", level: 72 },
-    { name: "Data analysis", level: 70 },
-    { name: "Project documentation", level: 88 }
+    "Data analysis", "Requirements gathering", "Documentation", "Project coordination",
+    "SQL queries", "Excel PivotTables and slicers", "KPI development", "Front-end development"
   ],
-  softSkills: ["Teamwork", "Leadership", "Communication", "Time management", "Critical thinking", "Adaptability", "Presentation"],
+  softSkills: ["Cross-team collaboration", "Problem solving", "Communication", "Time management", "Attention to detail", "Quick learner"],
 
   tools: [
-    { name: "Visual Studio Code", cat: "Code editor" },
-    { name: "Git and GitHub", cat: "Version control" },
-    { name: "Figma", cat: "Design" },
-    { name: "Canva", cat: "Design" },
-    { name: "MySQL", cat: "Database" },
-    { name: "Microsoft Excel", cat: "Spreadsheets" },
-    { name: "Microsoft Word", cat: "Documents" },
-    { name: "Notion", cat: "Planning" }
+    { name: "Bootstrap", cat: "Frontend" },
+    { name: "Figma", cat: "Design and prototyping" },
+    { name: "Canva", cat: "Design and prototyping" },
+    { name: "Framer", cat: "Design and prototyping" },
+    { name: "Draw.io", cat: "Design and prototyping" },
+    { name: "Microsoft Office", cat: "Productivity" },
+    { name: "Google Workspace", cat: "Productivity" },
+    { name: "Power BI", cat: "Productivity" },
+    { name: "Jira", cat: "Project management" },
+    { name: "HubSpot", cat: "CRM" },
+    { name: "RStudio", cat: "Data and analysis" },
+    { name: "Jamovi", cat: "Data and analysis" }
   ],
 
   programmingLanguages: [
-    { name: "JavaScript", level: 4, note: "Advanced" },
-    { name: "HTML and CSS", level: 5, note: "Expert" },
-    { name: "Python", level: 3, note: "Intermediate" },
-    { name: "PHP", level: 3, note: "Intermediate" },
-    { name: "Java", level: 2, note: "Beginner" },
-    { name: "SQL", level: 4, note: "Advanced" }
+    { name: "HTML", note: "Frontend" },
+    { name: "CSS", note: "Frontend" },
+    { name: "JavaScript", note: "Frontend" },
+    { name: "Python", note: "Data and analysis" },
+    { name: "R", note: "Data and analysis" },
+    { name: "SQL", note: "Data and analysis" }
   ],
-  spokenLanguages: [
-    { name: "Filipino", level: 5, note: "Native" },
-    { name: "English", level: 4, note: "Fluent" },
-    { name: "Cebuano", level: 3, note: "Conversational" }
-  ],
+  spokenLanguages: [],
 
   contact: {
-    email: "yourname@email.com",
-    phone: "+63 900 000 0000",
-    location: "City, Philippines",
-    intro: "I am open to internships, collaborations, and questions about my projects. The fastest way to reach me is by email.",
-    closing: "Have an opportunity or a project in mind?",
-    links: [
-      { label: "LinkedIn", url: "https://www.linkedin.com/" },
-      { label: "GitHub", url: "https://github.com/" },
-      { label: "Facebook", url: "https://www.facebook.com/" }
-    ]
+    email: "princessadjaniem@gmail.com",
+    phone: "0956 563 7686",
+    location: "Cavite, Philippines",
+    intro: "You can reach me by email or phone. I am happy to answer questions about my projects.",
+    closing: "Have a question or an opportunity to share?",
+    links: []
   }
 };
 /* ============================ END OF EDITABLE INFORMATION ============================ */
@@ -642,7 +636,7 @@ $("#photo").innerHTML = PROFILE.photo
     '<circle cx="200" cy="190" r="78" fill="var(--accent)" opacity=".85"/>' +
     '<path d="M50 500c0-90 66-150 150-150s150 60 150 150z" fill="var(--accent)" opacity=".85"/>' +
     '<text x="200" y="215" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="64" fill="var(--bg)">' + esc(initials) + "</text>" +
-    '<text x="200" y="470" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="20" fill="var(--bg)">Your photo here</text></svg>';
+    '<text x="200" y="470" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="20" fill="var(--bg)">Photo coming soon</text></svg>';
 
 /* Typing role */
 (function () {
@@ -671,8 +665,8 @@ $("#facts").innerHTML = PROFILE.facts.map(f => '<div class="fact"><dt>' + esc(f[
 $("#timeline").innerHTML = PROFILE.education.map(e =>
   '<article class="edu' + (e.current ? " current" : "") + '">' +
   '<div class="edu-top"><h3>' + esc(e.degree) + '</h3><span class="years">' + esc(e.years) + "</span></div>" +
-  '<p class="school">' + esc(e.level) + " · " + esc(e.school) + "</p>" +
-  "<ul>" + e.points.map(p => "<li>" + esc(p) + "</li>").join("") + "</ul></article>").join("");
+  '<p class="school">' + [e.level, e.school].filter(Boolean).map(esc).join(" · ") + "</p>" +
+  (e.points.length ? "<ul>" + e.points.map(p => "<li>" + esc(p) + "</li>").join("") + "</ul>" : "") + "</article>").join("");
 
 /* Projects */
 const types = ["All", ...new Set(PROFILE.projects.map(p => p.type))];
@@ -685,7 +679,7 @@ function renderProjects() {
   const list = PROFILE.projects.map((p, i) => ({ p, i })).filter(x => activeType === "All" || x.p.type === activeType);
   $("#projGrid").innerHTML = list.map(({ p, i }) =>
     '<button class="card" type="button" data-i="' + i + '" aria-haspopup="dialog">' +
-    '<div class="card-top"><span class="pill">' + esc(p.type) + "</span><span>" + esc(p.year) + "</span></div>" +
+    '<div class="card-top"><span class="pill">' + esc(p.type) + "</span>" + (p.year ? "<span>" + esc(p.year) + "</span>" : "") + "</div>" +
     "<h3>" + esc(p.title) + "</h3>" +
     '<p class="summary">' + esc(p.summary) + "</p>" +
     '<div class="myrole"><small>My role</small><strong>' + esc(p.role) + "</strong></div>" +
@@ -702,12 +696,12 @@ $("#projGrid").addEventListener("click", e => {
   const c = e.target.closest(".card"); if (!c) return;
   const p = PROFILE.projects[+c.dataset.i];
   dlg.innerHTML = '<div class="modal">' +
-    '<div class="modal-head"><div><span class="pill">' + esc(p.type) + " · " + esc(p.year) + '</span><h3 id="dlgTitle" style="margin-top:10px">' + esc(p.title) + "</h3></div>" +
+    '<div class="modal-head"><div><span class="pill">' + esc(p.type) + (p.year ? " · " + esc(p.year) : "") + '</span><h3 id="dlgTitle" style="margin-top:10px">' + esc(p.title) + "</h3></div>" +
     '<button class="icon-btn" type="button" id="dlgClose" aria-label="Close details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>' +
     '<div class="role-box"><h4>My role</h4><p>' + esc(p.role) + "</p></div>" +
     "<div><h4>Overview</h4><p>" + esc(p.overview) + "</p></div>" +
     "<div><h4>What I did</h4><ul>" + p.responsibilities.map(r => "<li>" + esc(r) + "</li>").join("") + "</ul></div>" +
-    "<div><h4>Result</h4><p>" + esc(p.outcome) + "</p></div>" +
+    (p.outcome ? "<div><h4>Result</h4><p>" + esc(p.outcome) + "</p></div>" : "") +
     '<div><h4>Tools used</h4><div class="tags" style="margin:0">' + p.tools.map(t => '<span class="tag">' + esc(t) + "</span>").join("") + "</div></div>" +
     (p.link ? '<div class="modal-links"><a class="btn" href="' + esc(p.link) + '" target="_blank" rel="noopener">' + esc(p.linkLabel || "Open") + "</a></div>" : "") +
     "</div>";
@@ -717,9 +711,7 @@ $("#projGrid").addEventListener("click", e => {
 dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 
 /* Skills, tools */
-$("#techSkills").innerHTML = PROFILE.skills.map(s =>
-  '<div class="bar-row"><div class="bar-label"><span>' + esc(s.name) + "</span><span>" + s.level + '%</span></div>' +
-  '<div class="track" role="img" aria-label="' + esc(s.name) + " " + s.level + ' percent"><div class="fill" style="width:' + s.level + '%"></div></div></div>').join("");
+$("#techSkills").innerHTML = '<div class="chips">' + PROFILE.skills.map(s => '<span class="soft">' + esc(s) + "</span>").join("") + "</div>";
 $("#softSkills").innerHTML = PROFILE.softSkills.map(s => '<span class="soft">' + esc(s) + "</span>").join("");
 $("#toolGrid").innerHTML = PROFILE.tools.map(t => {
   const ab = t.name.split(/\s+/).filter(w => /^[A-Za-z]/.test(w) && w.toLowerCase() !== "and").map(w => w[0]).slice(0, 2).join("").toUpperCase();
@@ -730,11 +722,12 @@ $("#toolGrid").innerHTML = PROFILE.tools.map(t => {
 function renderLangs(kind) {
   const list = kind === "spoken" ? PROFILE.spokenLanguages : PROFILE.programmingLanguages;
   $("#langPanel").innerHTML = list.map(l =>
-    '<div class="lang"><div class="lang-top"><b>' + esc(l.name) + "</b><small>" + esc(l.note) + "</small></div>" +
-    '<div class="dots" role="img" aria-label="' + esc(l.name) + ", " + l.level + ' out of 5">' +
-    [1, 2, 3, 4, 5].map(n => '<i class="' + (n <= l.level ? "on" : "") + '"></i>').join("") + "</div></div>").join("");
+    '<div class="lang"><div class="lang-top"><b>' + esc(l.name) + "</b>" + (l.note ? "<small>" + esc(l.note) + "</small>" : "") + "</div>" +
+    (l.level ? '<div class="dots" role="img" aria-label="' + esc(l.name) + ", " + l.level + ' out of 5">' +
+    [1, 2, 3, 4, 5].map(n => '<i class="' + (n <= l.level ? "on" : "") + '"></i>').join("") + "</div>" : "") + "</div>").join("");
 }
 renderLangs("programming");
+if (!PROFILE.spokenLanguages.length) { $(".tabs").style.display = "none"; }
 $$(".tab").forEach(t => t.addEventListener("click", () => {
   $$(".tab").forEach(x => x.setAttribute("aria-selected", x === t));
   $("#langPanel").setAttribute("aria-labelledby", t.id);
@@ -750,7 +743,7 @@ $("#contactGrid").innerHTML =
   '<div class="c-card"><span class="label">Email</span><span class="value">' + esc(C.email) + '</span><div class="c-actions"><button class="mini" type="button" data-copy="' + esc(C.email) + '">Copy email</button><a class="mini" href="mailto:' + esc(C.email) + '">Write email</a></div></div>' +
   '<div class="c-card"><span class="label">Phone</span><span class="value">' + esc(C.phone) + '</span><div class="c-actions"><button class="mini" type="button" data-copy="' + esc(C.phone) + '">Copy number</button><a class="mini" href="tel:' + esc(C.phone.replace(/[^+\d]/g, "")) + '">Call</a></div></div>' +
   '<div class="c-card"><span class="label">Location</span><span class="value">' + esc(C.location) + "</span></div>" +
-  '<div class="c-card"><span class="label">Find me online</span><div class="c-actions">' + C.links.map(l => '<a class="mini" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a>").join("") + "</div></div>";
+  (C.links.length ? '<div class="c-card"><span class="label">Find me online</span><div class="c-actions">' + C.links.map(l => '<a class="mini" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a>").join("") + "</div></div>" : "");
 
 const toast = $("#toast"); let tt;
 function say(msg) { toast.textContent = msg; toast.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove("show"), 2200); }
